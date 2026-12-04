@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Letter For You ♥</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #050204;
+  color: #eadce1;
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+/* Background glow */
+body::before {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(
+    circle,
+    rgba(160,15,55,0.16),
+    transparent 70%
+  );
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+/* Navbar */
+.navbar {
+  height: 70px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 7%;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,100,140,0.18);
+}
+
+.nav-logo {
+  color: #f5a3ba;
+  font-size: 22px;
+  font-style: italic;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #e8d5dc;
+  text-decoration: none;
+  font-size: 15px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: #ff789e;
+}
+
+.nav-links .letter-link {
+  color: #ffb5ca;
+  border: 1px solid #b83a60;
+  border-radius: 25px;
+  padding: 10px 20px;
+}
+
+/* Letter */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 20px 60px;
+}
+
+.letter {
+  width: 100%;
+  max-width: 750px;
+  padding: 55px 50px;
+  background: linear-gradient(
+    145deg,
+    rgba(43,8,22,0.75),
+    rgba(10,3,7,0.92)
+  );
+  border: 1px solid rgba(226,83,125,0.28);
+  border-radius: 12px;
+  box-shadow: 0 0 60px rgba(150,15,55,0.12);
+  animation: reveal 1.8s ease;
+}
+
+.flower {
+  text-align: center;
+  font-size: 42px;
+  color: #f47d9e;
+  margin-bottom: 20px;
+  text-shadow: 0 0 25px #e72c60;
+}
+
+h1 {
+  text-align: center;
+  color: #f5b5c6;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #b78a99;
+  font-style: italic;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.letter-content {
+  font-size: 17px;
+  line-height: 2;
+  color: #e5d5db;
+}
+
+.letter-content p {
+  margin-bottom: 23px;
+}
+
+.highlight {
+  color: #ff9bb6;
+  font-style: italic;
+}
+
+.closing {
+  margin-top: 45px;
+  text-align: right;
+  color: #f3a2b9;
+  font-style: italic;
+  font-size: 21px;
+}
+
+.footer {
+  text-align: center;
+  color: #754052;
+  margin-top: 45px;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:600px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-logo {
+    font-size: 17px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-links .letter-link {
+    padding: 8px 12px;
+  }
+
+  .letter {
+    padding: 35px 23px;
+  }
+
+  .letter-content {
+    font-size: 15px;
+    line-height: 1.9;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+  <div class="nav-links">
+    <a href="index.html" title="Home">⌂</a>
+    <a href="letter.html" title="My Letter">✉</a>
+  </div>
+</nav>
+
+
+<!-- LETTER -->
+<main class="container">
+
+  <article class="letter">
+
+    <div class="flower">✿</div>
+
+    <h1>A Little Confession...</h1>
+
+    <div class="subtitle">
+      Some feelings are better written than spoken.
+    </div>
+
+    <div class="letter-content">
+
+      <p>
+        I know I haven't been flower guy, and perhaps
+        that makes me seem like a man who has forgotten the
+        language of romance. But the truth is, I have never
+        wanted to give you something that would simply wither
+        in a few days.
+      </p>
+
+      <p class="highlight">
+      I wanted to create something beautiful.
+      Something that would exist because you inspired it.
+    </p>
+
+        <p>
+      So I sat down and created these lilies.
+      Not because they could ever compare to the
+      beauty of the person they were made for,
+      but because I wanted you to see that you
+      had inspired me to make something that
+      didn't exist before.
+    </p>
+
+          <p>
+      Every little detail, every moving particle,
+      every petal that comes together to form
+      a flower... I wanted it to become a little
+      reminder that somewhere, someone thought
+      you were worth creating something for.
+    </p>
+
+
+      <p>
+        Perhaps I have been too busy dreaming of giving you
+        an entire garden that I forgot that even the most
+        beautiful garden begins with a single flower.
+      </p>
+
+      <p>
+        But don't mistake my silence for a lack of thought.
+        You deserve flowers, yes. But you also deserve the
+        kind of love that makes receiving them feel like
+        the smallest of its wonders.
+      </p>
+
+      <p class="highlight">
+        And perhaps one day, I'll give you that garden.
+        Not just in flowers, but in every little way
+        that love can be expressed.
+      </p>
+
+    </div>
+
+    <div class="closing">
+      With thoughts of you, always. ♥
+    </div>
+
+    <div class="footer">
+      WRITTEN WITH LOVE
+    </div>
+
+  </article>
+
+</main>
+
+</body>
+</html>
